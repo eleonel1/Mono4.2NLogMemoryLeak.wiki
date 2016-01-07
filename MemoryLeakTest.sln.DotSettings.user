@@ -1,0 +1,5 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;&#xD;
+  &lt;Assembly Path="C:\Users\Edgar\Documents\Visual Studio 2015\MemoryLeakTest\packages\ServiceStack.Redis.3.9.71\lib\net35\ServiceStack.Redis.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Users\Edgar\Documents\Visual Studio 2015\MemoryLeakTest\packages\ServiceStack.Common.3.9.71\lib\net35\ServiceStack.Interfaces.dll" /&gt;&#xD;
+&lt;/AssemblyExplorer&gt;</s:String></wpf:ResourceDictionary>
